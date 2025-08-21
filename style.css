@@ -1,0 +1,110 @@
+
+:root{
+  --silver:#c0c0c0;
+  --cream:#f5f0e8;
+  --burgundy:#7a0f2b;
+  --lilac:#c8a2c8;
+  --gold:#d4af37;
+  --ink:#2b2b2b;
+  --white:#fff;
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+  color:var(--ink);
+  background:linear-gradient(180deg,var(--cream),#ffffff);
+}
+
+/* Navbar */
+.navbar{
+  position:sticky;top:0;z-index:50;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:.8rem 1rem;background:var(--burgundy);color:var(--white);
+  border-bottom:2px solid rgba(255,255,255,.15);
+}
+.navbar .brand{display:flex;align-items:center;gap:.6rem}
+.logo{height:40px}
+.brand-name{font-weight:700;letter-spacing:.5px}
+.navbar ul{list-style:none;display:flex;gap:1rem;margin:0;padding:0}
+.navbar a{color:var(--white);text-decoration:none;font-weight:600;opacity:.95}
+.navbar a:hover{opacity:1;text-decoration:underline}
+.btn-outline{
+  background:transparent;border:1.5px solid var(--gold);color:var(--white);
+  padding:.45rem .8rem;border-radius:999px;cursor:pointer;font-weight:600;
+}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(50% 50% at 20% 20%, rgba(255,255,255,.6) 0%, transparent 60%),
+    linear-gradient(135deg, var(--lilac) 0%, var(--cream) 60%);
+  color:var(--burgundy);text-align:center;padding:6rem 1rem 4rem;
+}
+.hero-inner{max-width:900px;margin:0 auto}
+.hero h1{font-size:clamp(2rem, 5vw, 3.5rem);margin:.2rem 0}
+.hero p{opacity:.9;margin:0 0 1rem}
+.btn-primary{
+  background:var(--gold);border:0;color:#3b2b11;
+  padding:.7rem 1.2rem;border-radius:999px;font-weight:700;cursor:pointer;
+  box-shadow:0 6px 16px rgba(212,175,55,.3);
+}
+.btn-primary:hover{filter:brightness(1.05)}
+
+/* Sections */
+.section{padding:3rem 1rem;max-width:1100px;margin:0 auto}
+.section-head h2{margin:.2rem 0 0}
+.section-head p{margin:.2rem 0 1rem;opacity:.8}
+
+/* Slider */
+.slider-wrap{position:relative}
+.slider{
+  display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:1rem 0;
+}
+.slide{
+  scroll-snap-align:center;min-width:220px;background:var(--white);border-radius:18px;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+  padding:1rem;text-align:center;border:1px solid rgba(0,0,0,.06);
+}
+.slide img{width:120px;height:120px;object-fit:contain}
+.slide h3{margin:.5rem 0 .2rem}
+.price{font-weight:700;color:var(--burgundy);margin:0 0 .6rem}
+.addCart{
+  background:var(--burgundy);color:var(--white);border:0;border-radius:12px;
+  padding:.5rem .8rem;cursor:pointer
+}
+
+.nav{position:absolute;top:50%;transform:translateY(-50%);border:0;width:42px;height:42px;
+  border-radius:50%;background:var(--burgundy);color:#fff;cursor:pointer;opacity:.9}
+.prev{left:-10px}.next{right:-10px}
+
+/* Cards & forms */
+.card{
+  background:var(--white);border-radius:18px;padding:1rem;border:1px solid rgba(0,0,0,.06);
+  box-shadow:0 10px 30px rgba(0,0,0,.06);
+}
+.form-card{max-width:800px;margin:1rem auto}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+input,select,textarea{
+  width:100%;padding:.65rem;border-radius:12px;border:1px solid #d7d7d7;font-family:inherit
+}
+textarea{min-height:110px;resize:vertical}
+.testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.testi-item{border-left:4px solid var(--lilac);padding-left:.8rem}
+.toast{margin-top:.6rem;background:var(--lilac);color:#3b2b3b;padding:.5rem .8rem;border-radius:12px}
+
+/* Cart modal */
+.cart-modal{border:0;border-radius:18px;padding:0;box-shadow:0 30px 60px rgba(0,0,0,.25)}
+.cart-box{min-width:320px;max-width:560px;padding:0;margin:0}
+.cart-head{display:flex;justify-content:space-between;align-items:center;padding:1rem;border-bottom:1px solid #eee}
+.cart-items{max-height:320px;overflow:auto;padding:1rem;display:flex;flex-direction:column;gap:.6rem}
+.cart-item{display:flex;justify-content:space-between;align-items:center;gap:.6rem}
+.qty{display:flex;align-items:center;gap:.4rem}
+.qty button{border:1px solid #ccc;background:#fafafa;border-radius:8px;padding:.2rem .5rem;cursor:pointer}
+.cart-foot{display:flex;justify-content:space-between;align-items:center;padding:1rem;border-top:1px solid #eee}
+.btn-close{background:#eee;border:0;border-radius:10px;padding:.3rem .5rem;cursor:pointer}
+
+/* Kontak & Footer */
+.kontak .map-placeholder{height:160px;display:flex;align-items:center;justify-content:center;color:#666}
+.footer{padding:1.4rem;text-align:center;background:linear-gradient(90deg,var(--burgundy), #41101f);color:#fff}

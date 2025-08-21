@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rebasa Spa — Modern Gen Z Aesthetic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="Rebasa Spa: pengalaman spa modern dan aesthetic dengan produk pilihan. Alamat: Jl. Sukses No. 1." />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="brand">
+      <img src="assets/logo.svg" alt="Logo Rebasa Spa" class="logo" />
+      <span class="brand-name">Rebasa Spa</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#produk">Produk</a></li>
+        <li><a href="#testimoni">Testimoni</a></li>
+        <li><a href="#kritik">Kritik & Saran</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+    <button id="cartBtn" class="btn-outline">🛒 <span id="cartCount">0</span></button>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-inner">
+      <h1>Rebasa Spa</h1>
+      <p>Rasakan pengalaman spa modern yang <em>aesthetic</em>, menenangkan, dan ramah Gen Z.</p>
+      <a href="#produk" class="btn-primary">Lihat Produk</a>
+    </div>
+  </section>
+
+  <!-- Produk Terlaris (Slider) -->
+  <section id="produk" class="produk section">
+    <div class="section-head">
+      <h2>Produk Terlaris</h2>
+      <p>Kurasi best-seller kami untuk relaksasi maksimal.</p>
+    </div>
+
+    <div class="slider-wrap">
+      <button class="nav prev" id="prevBtn" aria-label="Sebelumnya">‹</button>
+      <div class="slider" id="slider">
+        <!-- 5 slides max -->
+        <div class="slide" data-id="body-scrub" data-name="Body Scrub">
+          <img src="assets/product1.svg" alt="Body Scrub" />
+          <h3>Body Scrub</h3>
+          <p class="price">Rp89.000</p>
+          <button class="addCart">Tambah ke Keranjang</button>
+        </div>
+        <div class="slide" data-id="aroma-oil" data-name="Aromatherapy Oil">
+          <img src="assets/product2.svg" alt="Aromatherapy Oil" />
+          <h3>Aromatherapy Oil</h3>
+          <p class="price">Rp129.000</p>
+          <button class="addCart">Tambah ke Keranjang</button>
+        </div>
+        <div class="slide" data-id="massage-cream" data-name="Massage Cream">
+          <img src="assets/product3.svg" alt="Massage Cream" />
+          <h3>Massage Cream</h3>
+          <p class="price">Rp149.000</p>
+          <button class="addCart">Tambah ke Keranjang</button>
+        </div>
+        <div class="slide" data-id="facial-kit" data-name="Facial Kit">
+          <img src="assets/product4.svg" alt="Facial Kit" />
+          <h3>Facial Kit</h3>
+          <p class="price">Rp199.000</p>
+          <button class="addCart">Tambah ke Keranjang</button>
+        </div>
+        <div class="slide" data-id="relax-candle" data-name="Relaxing Candle">
+          <img src="assets/product5.svg" alt="Relaxing Candle" />
+          <h3>Relaxing Candle</h3>
+          <p class="price">Rp99.000</p>
+          <button class="addCart">Tambah ke Keranjang</button>
+        </div>
+      </div>
+      <button class="nav next" id="nextBtn" aria-label="Berikutnya">›</button>
+    </div>
+
+    <div class="cta">
+      <button id="checkoutBtn" class="btn-primary">Checkout</button>
+    </div>
+  </section>
+
+  <!-- Testimoni -->
+  <section id="testimoni" class="testimoni section">
+    <div class="section-head">
+      <h2>Testimoni Pelanggan</h2>
+      <p>Suara mereka yang sudah merasakan pelayanan kami.</p>
+    </div>
+    <div id="testimoniList" class="testi-grid" aria-live="polite"></div>
+
+    <div class="card form-card">
+      <h3>Tulis Testimoni Anda</h3>
+      <form id="testimoniForm">
+        <div class="form-row">
+          <input type="text" id="nama" placeholder="Nama" required />
+          <select id="rating" required>
+            <option value="" disabled selected>Rating</option>
+            <option>⭐</option><option>⭐⭐</option><option>⭐⭐⭐</option><option>⭐⭐⭐⭐</option><option>⭐⭐⭐⭐⭐</option>
+          </select>
+        </div>
+        <textarea id="pesan" placeholder="Ceritakan pengalaman Anda..." required></textarea>
+        <button type="submit" class="btn-primary">Kirim Testimoni</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Kritik & Saran -->
+  <section id="kritik" class="section">
+    <div class="section-head">
+      <h2>Kritik & Saran</h2>
+      <p>Bantu kami menjadi lebih baik.</p>
+    </div>
+    <div class="card form-card">
+      <form id="saranForm">
+        <input type="text" id="saranNama" placeholder="Nama (opsional)" />
+        <textarea id="saranPesan" placeholder="Tulis kritik/saran Anda..." required></textarea>
+        <button type="submit" class="btn-outline">Kirim</button>
+      </form>
+      <div id="saranToast" class="toast" role="status" aria-live="polite" hidden>Terima kasih atas masukan Anda!</div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section id="kontak" class="kontak section">
+    <div class="section-head">
+      <h2>Alamat Kami</h2>
+      <p>Jl. Sukses No. 1</p>
+    </div>
+    <div class="map-placeholder card">
+      <p>Peta akan tampil di sini (opsional).</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Rebasa Spa • Aesthetic wellness for everyone</p>
+  </footer>
+
+  <!-- Cart Modal -->
+  <dialog id="cartModal" class="cart-modal">
+    <form method="dialog" class="cart-box">
+      <header class="cart-head">
+        <h3>Keranjang</h3>
+        <button value="close" class="btn-close" aria-label="Tutup">✕</button>
+      </header>
+      <div id="cartItems" class="cart-items"></div>
+      <footer class="cart-foot">
+        <strong>Total: <span id="cartTotal">Rp0</span></strong>
+        <button id="modalCheckout" class="btn-primary" value="default">Checkout</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 220 220">
+<rect width="220" height="220" rx="24" fill="#f5f0e8"/>
+<g transform="translate(40,30)">
+  <rect x="20" y="40" width="120" height="80" rx="18" fill="#c0c0c0"/>
+  <rect x="40" y="60" width="80" height="40" rx="12" fill="#ffffff"/>
+  <circle cx="160" cy="100" r="12" fill="#d4af37"/>
+</g>
+<text x="110" y="210" text-anchor="middle" font-family="Poppins" font-size="12" fill="#7a0f2b">Massage Cream</text>
+</svg>

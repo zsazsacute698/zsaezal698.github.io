@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 220 220">
+<rect width="220" height="220" rx="24" fill="#f5f0e8"/>
+<g transform="translate(40,20)">
+  <rect x="30" y="120" width="80" height="20" rx="10" fill="#c0c0c0"/>
+  <circle cx="70" cy="90" r="34" fill="#d4af37"/>
+  <path d="M70 65 C68 60, 72 54, 70 50" stroke="#7a0f2b" stroke-width="3" fill="none"/>
+</g>
+<text x="110" y="210" text-anchor="middle" font-family="Poppins" font-size="12" fill="#7a0f2b">Relaxing Candle</text>
+</svg>
